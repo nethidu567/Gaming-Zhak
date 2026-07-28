@@ -1,0 +1,6 @@
+{
+  "name": "NEXAKEEP AI",
+  "description": "NEXAKEEP AI - Personal AI assistant created by Nethidu Anuhas with programming, graphic design, video editing capabilities, web search, and bilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
